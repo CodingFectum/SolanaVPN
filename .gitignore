@@ -1,0 +1,38 @@
+# Solana/Anchor
+.anchor/
+target/
+test-ledger/
+.DS_Store
+
+# Wallet files (IMPORTANT: Never commit private keys!)
+wallet.json
+*.json
+!package.json
+!tsconfig.json
+!Cargo.lock
+
+# Node
+node_modules/
+.yarn/
+dist/
+.env
+.env.local
+
+# Rust
+**/*.rs.bk
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
